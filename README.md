@@ -119,6 +119,8 @@ NHA-5-017/
 │   ├── requirements.txt
 │   ├── scored_prices.csv
 │   └── test_connection.py
+├── scraper/
+│   └── amazon_daily_collector.ipynb
 ├── price-detection-model/
 │   ├── amazon.ipynb
 │   ├── detector.py
@@ -171,7 +173,7 @@ DEPI Round 5, Data Engineering track. Group ALX5_AIS5_G1.
 - [Eng. Moaz Abdelsamad Rezq Mohamed](https://www.linkedin.com/in/moaz-abdelsamad-758b01267), Team Leader
 - [Eng. Mohamed Zoher Mohamed Ibrahim](https://www.linkedin.com/in/mohamed-zoher-391712286)
 - [Eng. Abdelrahman Ali Mohamed Ali](https://www.linkedin.com/in/abdelrahman-ali-hmeda-54596420a)
-- Eng. Amr Ibrahim Mohamed Ali Ahmed
+- [Eng. Amr Ibrahim Mohamed Ali Ahmed](https://www.linkedin.com/in/amr-ibrahim-3845b5347/)
 
 Instructor: [Eng. Mohammed Hamed](https://www.linkedin.com/in/mohammed-hamed-b81064195)
 
