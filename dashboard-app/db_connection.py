@@ -7,7 +7,7 @@ def get_connection():
 
     connection_string = (
         "Driver={ODBC Driver 17 for SQL Server};"
-        "Server=.\\MSSQL2025;"
+        "Server=localhost;"
         "Database=AmazonEgPrices;"
         "Trusted_Connection=yes;"
     )
