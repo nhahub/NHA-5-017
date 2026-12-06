@@ -168,12 +168,12 @@ The full procedure, including how to refresh the scores from the notebook and ho
 
 DEPI Round 5, Data Engineering track. Group ALX5_AIS5_G1.
 
-- **[Eng. Moaz Abdelsamad Rezq Mohamed](https://www.linkedin.com/in/moaz-abdelsamad-758b01267), Team Leader
-- Eng. Mohamed Zoher Mohamed Ibrahim
-- Eng. Abdelrahman Ali Mohamed Ali
+- [Eng. Moaz Abdelsamad Rezq Mohamed](https://www.linkedin.com/in/moaz-abdelsamad-758b01267), Team Leader
+- [Eng. Mohamed Zoher Mohamed Ibrahim](https://www.linkedin.com/in/mohamed-zoher-391712286)
+- [Eng. Abdelrahman Ali Mohamed Ali](https://www.linkedin.com/in/abdelrahman-ali-hmeda-54596420a)
 - Eng. Amr Ibrahim Mohamed Ali Ahmed
 
-Instructor: Eng. Mohammed Hamed.
+Instructor: [Eng. Mohammed Hamed](https://www.linkedin.com/in/mohammed-hamed-b81064195)
 
 ## Acknowledgements
 
