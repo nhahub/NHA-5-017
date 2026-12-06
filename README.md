@@ -160,7 +160,7 @@ The full procedure, including how to refresh the scores from the notebook and ho
 
 ## Documentation
 
-- [Full project documentation](Documents/Fake-Price-Radar-Documentation.pdf) covers planning and management, literature review, requirements, system analysis and design, implementation, testing and the user manual.
+- [Full project documentation](Documents/Documentation.pdf) covers planning and management, literature review, requirements, system analysis and design, implementation, testing and the user manual.
 - [Proposal](Documents/Proposal.pdf)
 - [Literature review](Documents/Literature-Review.pdf)
 - [Requirements gathering](Documents/Requirements_Gathering.pdf)
