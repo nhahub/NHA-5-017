@@ -168,9 +168,13 @@ The full procedure, including how to refresh the scores from the notebook and ho
 
 DEPI Round 5, Data Engineering track. Group ALX5_AIS5_G1.
 
-- **Eng. Moaz Abdelsamad Rezq Mohamed**, Team Leader
+- **[Eng. Moaz Abdelsamad Rezq Mohamed](https://www.linkedin.com/in/moaz-abdelsamad-758b01267), Team Leader
 - Eng. Mohamed Zoher Mohamed Ibrahim
 - Eng. Abdelrahman Ali Mohamed Ali
 - Eng. Amr Ibrahim Mohamed Ali Ahmed
 
 Instructor: Eng. Mohammed Hamed.
+
+## Acknowledgements
+
+This project was completed as the final project of the [Digital Egypt Pioneers Initiative (DEPI)](https://depi.gov.eg/), Round 5, in the Data Engineering track. The team thanks DEPI for the training and the opportunity to build it, and Eng. Mohammed Hamed for his guidance and supervision throughout the project.
