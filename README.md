@@ -73,7 +73,7 @@ The dashboard reads the snapshots from SQL Server and the scores from `scored_pr
 
 ## Project at a Glance
 
-[![Fake Price Radar at a glance](assets/infographic.png)](assets/infographic.png)
+[![Fake Price Radar at a glance](assets/infographic22.png)](assets/infographic22.png)
 
 *Project summary: data, method, detection signals and results.*
 
